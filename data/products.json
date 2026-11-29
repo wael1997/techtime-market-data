@@ -9,7 +9,7 @@
     "avgPrice": 149.01,
     "trendInterest": null,
     "trendStatus": "تعذر الجلب (حظر مؤقت من جوجل، طبيعي أحيانًا)",
-    "updated": "2026-11-28"
+    "updated": "2026-11-29"
   },
   {
     "id": "joda_harbo",
@@ -21,7 +21,7 @@
     "avgPrice": null,
     "trendInterest": null,
     "trendStatus": "تعذر الجلب (حظر مؤقت من جوجل، طبيعي أحيانًا)",
-    "updated": "2026-11-28"
+    "updated": "2026-11-29"
   },
   {
     "id": "joda_voltlink",
@@ -33,7 +33,7 @@
     "avgPrice": null,
     "trendInterest": null,
     "trendStatus": "تعذر الجلب (حظر مؤقت من جوجل، طبيعي أحيانًا)",
-    "updated": "2026-11-28"
+    "updated": "2026-11-29"
   },
   {
     "id": "joda_airvolt",
@@ -41,23 +41,23 @@
     "name": "مضخة هواء جودا AirVolt / مضخة بدون بطارية",
     "competitorsCount": 1,
     "competitorsList": "amazon_sa",
-    "minPrice": 10.0,
-    "avgPrice": 53.07,
+    "minPrice": 9.78,
+    "avgPrice": 59.66,
     "trendInterest": null,
     "trendStatus": "تعذر الجلب (حظر مؤقت من جوجل، طبيعي أحيانًا)",
-    "updated": "2026-11-28"
+    "updated": "2026-11-29"
   },
   {
     "id": "ravpower_pb",
     "cat": "بطاريات متنقلة",
     "name": "بطارية راف باور",
-    "competitorsCount": 1,
-    "competitorsList": "amazon_sa",
-    "minPrice": 75.0,
-    "avgPrice": 122.0,
+    "competitorsCount": 0,
+    "competitorsList": "",
+    "minPrice": null,
+    "avgPrice": null,
     "trendInterest": null,
     "trendStatus": "تعذر الجلب (حظر مؤقت من جوجل، طبيعي أحيانًا)",
-    "updated": "2026-11-28"
+    "updated": "2026-11-29"
   },
   {
     "id": "joda_voltpad",
@@ -69,7 +69,7 @@
     "avgPrice": null,
     "trendInterest": null,
     "trendStatus": "تعذر الجلب (حظر مؤقت من جوجل، طبيعي أحيانًا)",
-    "updated": "2026-11-28"
+    "updated": "2026-11-29"
   },
   {
     "id": "joda_cable240",
@@ -77,22 +77,22 @@
     "name": "كيبل جودا 240 واط",
     "competitorsCount": 3,
     "competitorsList": "aletawiksa, iblackstores, amazon_sa",
-    "minPrice": 46.45,
-    "avgPrice": 353.98,
+    "minPrice": 89.0,
+    "avgPrice": 377.87,
     "trendInterest": null,
     "trendStatus": "تعذر الجلب (حظر مؤقت من جوجل، طبيعي أحيانًا)",
-    "updated": "2026-11-28"
+    "updated": "2026-11-29"
   },
   {
     "id": "joda_car_charger",
     "cat": "شواحن سيارة",
     "name": "شاحن سيارة جودا",
-    "competitorsCount": 4,
-    "competitorsList": "aletawiksa, al3bor-telecom, wjhtektelecome, amazon_sa",
-    "minPrice": 20.68,
-    "avgPrice": 73.98,
+    "competitorsCount": 3,
+    "competitorsList": "aletawiksa, al3bor-telecom, wjhtektelecome",
+    "minPrice": 34.99,
+    "avgPrice": 77.15,
     "trendInterest": null,
     "trendStatus": "تعذر الجلب (حظر مؤقت من جوجل، طبيعي أحيانًا)",
-    "updated": "2026-11-28"
+    "updated": "2026-11-29"
   }
 ]
