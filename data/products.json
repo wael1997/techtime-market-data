@@ -9,19 +9,19 @@
     "avgPrice": null,
     "trendInterest": null,
     "trendStatus": "تعذر الجلب (حظر مؤقت من جوجل، طبيعي أحيانًا)",
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   {
     "id": "joda_harbo",
     "cat": "منصات ومحطات شحن",
     "name": "منصة جودا هاربو لشحن البطاريات",
-    "competitorsCount": 1,
-    "competitorsList": "amazon_sa",
-    "minPrice": 140.97,
-    "avgPrice": 297.04,
+    "competitorsCount": 0,
+    "competitorsList": "",
+    "minPrice": null,
+    "avgPrice": null,
     "trendInterest": null,
     "trendStatus": "تعذر الجلب (حظر مؤقت من جوجل، طبيعي أحيانًا)",
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   {
     "id": "joda_voltlink",
@@ -33,7 +33,7 @@
     "avgPrice": null,
     "trendInterest": null,
     "trendStatus": "تعذر الجلب (حظر مؤقت من جوجل، طبيعي أحيانًا)",
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   {
     "id": "joda_airvolt",
@@ -41,35 +41,35 @@
     "name": "مضخة هواء جودا AirVolt / مضخة بدون بطارية",
     "competitorsCount": 1,
     "competitorsList": "amazon_sa",
-    "minPrice": 11.0,
-    "avgPrice": 43.41,
+    "minPrice": 545.65,
+    "avgPrice": 545.65,
     "trendInterest": null,
     "trendStatus": "تعذر الجلب (حظر مؤقت من جوجل، طبيعي أحيانًا)",
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   {
     "id": "ravpower_pb",
     "cat": "بطاريات متنقلة",
     "name": "بطارية راف باور",
-    "competitorsCount": 1,
-    "competitorsList": "amazon_sa",
-    "minPrice": 59.0,
-    "avgPrice": 126.0,
-    "trendInterest": null,
-    "trendStatus": "تعذر الجلب (حظر مؤقت من جوجل، طبيعي أحيانًا)",
-    "updated": "2026-12-14"
-  },
-  {
-    "id": "joda_voltpad",
-    "cat": "شواحن جدارية",
-    "name": "شاحن جودا فولت باد / VoltPad",
     "competitorsCount": 0,
     "competitorsList": "",
     "minPrice": null,
     "avgPrice": null,
     "trendInterest": null,
     "trendStatus": "تعذر الجلب (حظر مؤقت من جوجل، طبيعي أحيانًا)",
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
+  },
+  {
+    "id": "joda_voltpad",
+    "cat": "شواحن جدارية",
+    "name": "شاحن جودا فولت باد / VoltPad",
+    "competitorsCount": 1,
+    "competitorsList": "amazon_sa",
+    "minPrice": 110.0,
+    "avgPrice": 110.0,
+    "trendInterest": null,
+    "trendStatus": "تعذر الجلب (حظر مؤقت من جوجل، طبيعي أحيانًا)",
+    "updated": "2026-12-15"
   },
   {
     "id": "joda_cable240",
@@ -78,21 +78,21 @@
     "competitorsCount": 3,
     "competitorsList": "aletawiksa, iblackstores, amazon_sa",
     "minPrice": 51.0,
-    "avgPrice": 394.58,
+    "avgPrice": 503.26,
     "trendInterest": null,
     "trendStatus": "تعذر الجلب (حظر مؤقت من جوجل، طبيعي أحيانًا)",
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   {
     "id": "joda_car_charger",
     "cat": "شواحن سيارة",
     "name": "شاحن سيارة جودا",
-    "competitorsCount": 4,
-    "competitorsList": "aletawiksa, al3bor-telecom, wjhtektelecome, amazon_sa",
+    "competitorsCount": 3,
+    "competitorsList": "aletawiksa, al3bor-telecom, wjhtektelecome",
     "minPrice": 34.99,
-    "avgPrice": 101.1,
+    "avgPrice": 85.15,
     "trendInterest": null,
     "trendStatus": "تعذر الجلب (حظر مؤقت من جوجل، طبيعي أحيانًا)",
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   }
 ]
