@@ -3,13 +3,13 @@
     "id": "joda_20000",
     "cat": "بطاريات متنقلة",
     "name": "بطارية جودا 20000mAh",
-    "competitorsCount": 0,
-    "competitorsList": "",
-    "minPrice": null,
-    "avgPrice": null,
+    "competitorsCount": 1,
+    "competitorsList": "iblackstores",
+    "minPrice": 149.01,
+    "avgPrice": 149.01,
     "trendInterest": null,
     "trendStatus": "تعذر الجلب (حظر مؤقت من جوجل، طبيعي أحيانًا)",
-    "updated": "2026-12-21"
+    "updated": "2026-12-22"
   },
   {
     "id": "joda_harbo",
@@ -21,7 +21,7 @@
     "avgPrice": null,
     "trendInterest": null,
     "trendStatus": "تعذر الجلب (حظر مؤقت من جوجل، طبيعي أحيانًا)",
-    "updated": "2026-12-21"
+    "updated": "2026-12-22"
   },
   {
     "id": "joda_voltlink",
@@ -33,31 +33,31 @@
     "avgPrice": null,
     "trendInterest": null,
     "trendStatus": "تعذر الجلب (حظر مؤقت من جوجل، طبيعي أحيانًا)",
-    "updated": "2026-12-21"
+    "updated": "2026-12-22"
   },
   {
     "id": "joda_airvolt",
     "cat": "منتجات السيارة",
     "name": "مضخة هواء جودا AirVolt / مضخة بدون بطارية",
-    "competitorsCount": 1,
-    "competitorsList": "amazon_sa",
-    "minPrice": 10.8,
-    "avgPrice": 71.3,
+    "competitorsCount": 0,
+    "competitorsList": "",
+    "minPrice": null,
+    "avgPrice": null,
     "trendInterest": null,
     "trendStatus": "تعذر الجلب (حظر مؤقت من جوجل، طبيعي أحيانًا)",
-    "updated": "2026-12-21"
+    "updated": "2026-12-22"
   },
   {
     "id": "ravpower_pb",
     "cat": "بطاريات متنقلة",
     "name": "بطارية راف باور",
-    "competitorsCount": 1,
-    "competitorsList": "amazon_sa",
-    "minPrice": 150.0,
-    "avgPrice": 159.5,
+    "competitorsCount": 0,
+    "competitorsList": "",
+    "minPrice": null,
+    "avgPrice": null,
     "trendInterest": null,
     "trendStatus": "تعذر الجلب (حظر مؤقت من جوجل، طبيعي أحيانًا)",
-    "updated": "2026-12-21"
+    "updated": "2026-12-22"
   },
   {
     "id": "joda_voltpad",
@@ -69,30 +69,30 @@
     "avgPrice": null,
     "trendInterest": null,
     "trendStatus": "تعذر الجلب (حظر مؤقت من جوجل، طبيعي أحيانًا)",
-    "updated": "2026-12-21"
+    "updated": "2026-12-22"
   },
   {
     "id": "joda_cable240",
     "cat": "كيابل شحن",
     "name": "كيبل جودا 240 واط",
     "competitorsCount": 2,
-    "competitorsList": "aletawiksa, amazon_sa",
-    "minPrice": 77.0,
-    "avgPrice": 531.62,
+    "competitorsList": "aletawiksa, iblackstores",
+    "minPrice": 89.0,
+    "avgPrice": 194.0,
     "trendInterest": null,
     "trendStatus": "تعذر الجلب (حظر مؤقت من جوجل، طبيعي أحيانًا)",
-    "updated": "2026-12-21"
+    "updated": "2026-12-22"
   },
   {
     "id": "joda_car_charger",
     "cat": "شواحن سيارة",
     "name": "شاحن سيارة جودا",
-    "competitorsCount": 4,
-    "competitorsList": "aletawiksa, al3bor-telecom, wjhtektelecome, amazon_sa",
+    "competitorsCount": 3,
+    "competitorsList": "aletawiksa, al3bor-telecom, wjhtektelecome",
     "minPrice": 34.99,
-    "avgPrice": 99.26,
+    "avgPrice": 85.15,
     "trendInterest": null,
     "trendStatus": "تعذر الجلب (حظر مؤقت من جوجل، طبيعي أحيانًا)",
-    "updated": "2026-12-21"
+    "updated": "2026-12-22"
   }
 ]
